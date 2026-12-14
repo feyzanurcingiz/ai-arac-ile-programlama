@@ -1,0 +1,307 @@
+
+============================================================
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Tarih / Saat : 2026-12-14 14:23:28
+Hedef Dosya  : hedef.py
+Genel Durum  : BAŞARISIZ / KONTROL GEREKLİ
+Test Özeti   : 9 testin 8'i geçti, 1 test başarısız/hatalı.
+-
+Yapay Zekâ Analizi:
+* **Hata Nerede?:** Testte (`test_uretilen.py`, satır 62).
+* **Nedeni:** Python'da kayan noktalı sayıların (float) hassasiyet sınırları ve `round()` fonksiyonunun ondalık basamak davranışı nedeniyle, büyük sayılarda (`10,000,000 * 0.95` gibi) yapılan ondalık hesaplamalar beklenen `9499999.91` yerine Python'un `9499999.9` (veya `9499999.90` gösterimi) değerini üretmesine yol açmaktadır. Kaynak kod `round(..., 2)` kullanarak doğru bir yuvarlama yapmaktadır, ancak testteki beklenti değeri ondalık hassasiyeti atladığı için hatalıdır.
+* **Çözüm Önerisi:** `test_buyuk_degerler` test fonksiyonundaki beklenen değeri (Assertion) kaynak kodun ürettiği doğru hassasiyete (`9499999.9` veya `9499999.90`) göre güncelleyin.
+============================================================
